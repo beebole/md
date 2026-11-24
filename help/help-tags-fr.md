@@ -2,4 +2,4 @@ La section Tags indique les tags auxquels cette entité appartient. L'associatio
 
 ---
 
-[En savoir plus dans la documentation →](https://beebole.com/help/documentation/tags?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)
+[En savoir plus dans la documentation →](https://beebole.com/help/fr/documentation/tags?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)
