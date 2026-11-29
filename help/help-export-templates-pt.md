@@ -1,0 +1,4 @@
+«Cabeçalho e rodapé do PDF» define o que é impresso no topo e no fundo de cada página de uma exportação em PDF. Edite cada um no respetivo separador, «Cabeçalho» ou «Rodapé», com os marcadores indicados em «Marcadores disponíveis» para o logótipo e o nome da organização, o nome do relatório, a pessoa que exporta, a data e os números de página. Por predefinição, o cabeçalho mostra o logótipo da organização por cima do nome do relatório e o rodapé, a data da exportação e o número da página sobre o total; «Repor o modelo predefinido» remove uma alteração feita aqui. O cabeçalho e o rodapé são herdados ao nível da organização e podem ser substituídos por etiqueta, para as pessoas que a têm.
+---
+
+[Saiba mais na documentação →](https://beebole.com/help/documentation/data-exports?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

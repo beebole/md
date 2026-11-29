@@ -1,0 +1,4 @@
+A „PDF fejléc és lábléc” határozza meg, mi kerül a PDF-exportálás minden oldalának tetejére és aljára. Mindkettőt a saját lapján, a „Fejléc” vagy a „Lábléc” lapon szerkesztheti, az „Elérhető helyőrzők” alatt felsorolt helyőrzőkkel a szervezet logójához és nevéhez, a jelentés nevéhez, az exportáló személyhez, a dátumhoz és az oldalszámokhoz. Alapértelmezés szerint a fejléc a szervezet logóját mutatja a jelentés neve fölött, a lábléc pedig az exportálás dátumát és az oldalszámot az oldalak teljes számával; a „Visszaállítás az alapértelmezett sablonra” eltávolítja az itt végzett módosítást. A fejléc és a lábléc a szervezeti szintről öröklődik, és címkénként felülírható, a címkével ellátott személyek számára.
+---
+
+[Tudjon meg többet a dokumentációban →](https://beebole.com/help/documentation/data-exports?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

@@ -1,0 +1,4 @@
+En «Encabezado y pie de página del PDF» se define lo que se imprime arriba y abajo de cada página de una exportación a PDF. Edite cada uno en su pestaña, «Encabezado» o «Pie de página», con los marcadores que aparecen en «Marcadores disponibles» para el logotipo y el nombre de la organización, el nombre del informe, la persona que exporta, la fecha y los números de página. Por defecto, el encabezado muestra el logotipo de la organización sobre el nombre del informe y el pie de página, la fecha de exportación y el número de página sobre el total; «Restablecer la plantilla predeterminada» elimina un cambio hecho aquí. El encabezado y el pie de página se heredan del nivel de la organización y pueden anularse por etiqueta, para las personas que la llevan.
+---
+
+[Más información en la documentación →](https://beebole.com/help/es/documentation/data-exports?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

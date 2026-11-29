@@ -1,0 +1,4 @@
+«Intestazione e piè di pagina PDF» definisce ciò che viene stampato in alto e in basso su ogni pagina di un'esportazione PDF. Modifica ciascuno nella sua scheda, «Intestazione» o «Piè di pagina», con i segnaposto elencati in «Segnaposto disponibili» per il logo e il nome dell'organizzazione, il nome del rapporto, la persona che esporta, la data e i numeri di pagina. Per impostazione predefinita, l'intestazione mostra il logo dell'organizzazione sopra il nome del rapporto e il piè di pagina la data dell'esportazione e il numero di pagina sul totale; «Ripristina il modello predefinito» rimuove una modifica fatta qui. Intestazione e piè di pagina sono ereditati dal livello dell'organizzazione e possono essere sovrascritti per tag, per le persone che lo hanno.
+---
+
+[Maggiori informazioni nella documentazione →](https://beebole.com/help/documentation/data-exports?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

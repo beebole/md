@@ -1,0 +1,4 @@
+« En-tête et pied de page PDF » définit ce qui s'imprime en haut et en bas de chaque page d'un export PDF. Modifiez chacun dans son onglet, « En-tête » ou « Pied de page », avec les variables listées sous « Variables disponibles » pour le logo et le nom de l'organisation, le nom du rapport, la personne qui exporte, la date et les numéros de page. Par défaut, l'en-tête affiche le logo de l'organisation au-dessus du nom du rapport, et le pied de page la date de l'export et le numéro de page sur le total ; « Rétablir le modèle par défaut » supprime une modification faite ici. L'en-tête et le pied de page sont hérités du niveau de l'organisation et peuvent être remplacés par tag, pour les personnes qui le portent.
+---
+
+[En savoir plus dans la documentation →](https://beebole.com/help/fr/documentation/data-exports?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

@@ -1,0 +1,4 @@
+Die „PDF-Kopf- und Fußzeile“ werden oben und unten auf jeder Seite eines PDF-Exports gedruckt. Sie bearbeiten sie auf den Reitern „Kopfzeile“ und „Fußzeile“ mit den unter „Verfügbare Platzhalter“ aufgeführten Platzhaltern für Logo und Namen der Organisation, den Berichtsnamen, die exportierende Person, das Datum und die Seitenzahlen. Standardmäßig zeigt die Kopfzeile das Logo der Organisation über dem Berichtsnamen und die Fußzeile das Exportdatum, die Seitenzahl und die Gesamtzahl der Seiten; „Auf Standardvorlage zurücksetzen“ entfernt eine hier vorgenommene Änderung. Kopf- und Fußzeile werden von der Organisationsebene geerbt und können pro Tag überschrieben werden, für die Personen mit diesem Tag.
+---
+
+[Mehr in der Dokumentation →](https://beebole.com/help/documentation/data-exports?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

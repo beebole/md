@@ -1,0 +1,4 @@
+'PDF-kop- en voettekst' bepaalt wat bovenaan en onderaan elke pagina van een PDF-export wordt afgedrukt. Bewerk elk op het eigen tabblad, 'Koptekst' of 'Voettekst', met de variabelen onder 'Beschikbare variabelen' voor het logo en de naam van de organisatie, de naam van het rapport, de persoon die exporteert, de datum en de paginanummers. Standaard toont de koptekst het logo van de organisatie boven de naam van het rapport en de voettekst de exportdatum en het paginanummer van het totaal; 'Standaardsjabloon herstellen' verwijdert een wijziging die hier is gemaakt. De kop- en voettekst worden overgeërfd van het organisatieniveau en kunnen per tag worden overschreven, voor de personen met die tag.
+---
+
+[Lees meer in de documentatie →](https://beebole.com/help/documentation/data-exports?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)
