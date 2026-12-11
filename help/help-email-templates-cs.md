@@ -1,4 +1,4 @@
-Šablony e-mailů umožňují přizpůsobit obsah automatických e-mailů odesílaných platformou: kódy pro registraci a přihlášení, pozvánky, zmínky, odeslané, schválené a zamítnuté výkazy práce, připomenutí, připomenutí schválení, souhrny a automaticky zastavené časovače. Šablona ponechaná ve výchozím stavu se zobrazuje ve vašem aktuálním jazyce a odesílá se v jazyce každého příjemce. Šablony se dědí z úrovně organizace a lze je přepsat podle štítku. Každý typ šablony lze upravovat samostatně.
+Šablony e-mailů můžete upravit pro organizaci nebo nastavit vlastní šablonu pro štítek. Beebole zobrazuje výchozí text v jazyce rozhraní a vlastní text odesílá tak, jak jste ho napsali. U zkušebních a bezplatných účtů, které Beebole neoznačilo jako důvěryhodné, obsahují pozvánky mimo firemní doménu odesílatele standardní text a logo Beebole a e-mailovou adresu odesílatele.
 ---
 
 [Více informací v dokumentaci →](https://beebole.com/help/documentation/notifications?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

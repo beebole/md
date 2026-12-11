@@ -1,4 +1,4 @@
-Szablony e-maili pozwalają dostosować treść automatycznych wiadomości e-mail wysyłanych przez platformę: kody rejestracji i logowania, zaproszenia, wzmianki, przesłane, zatwierdzone i odrzucone karty czasu pracy, przypomnienia, przypomnienia o zatwierdzeniu, podsumowania i automatycznie zatrzymane minutniki. Szablon pozostawiony jako domyślny wyświetla się w Twoim bieżącym języku i jest wysyłany w języku każdego odbiorcy. Szablony są dziedziczone z poziomu organizacji i mogą być zastąpione dla poszczególnych tagów. Każdy typ szablonu można edytować niezależnie.
+Edytuj szablony e-maili organizacji lub ustaw własny szablon dla tagu. Beebole wyświetla domyślną treść w języku interfejsu i wysyła własną treść w takiej postaci, w jakiej została napisana. Na kontach próbnych i bezpłatnych, których Beebole nie oznaczyło jako zaufane, zaproszenia poza domenę firmową nadawcy zawierają standardową treść i logo Beebole oraz adres e-mail nadawcy.
 ---
 
 [Dowiedz się więcej w dokumentacji →](https://beebole.com/help/documentation/notifications?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

@@ -1,4 +1,4 @@
-O período válido para registo de tempo delimita quando o tempo pode ser registado, com uma data «De» e/ou «Até». Os registos fora desse período são recusados, e deixar uma data vazia mantém esse lado em aberto. Use-o para fechar um projeto concluído sem o arquivar, ou para refletir as datas de contrato de uma pessoa. Pode ser definido por pessoa, projeto ou etiqueta, prevalecendo o valor mais específico.
+Use «De» e «Até» para limitar o período em que se pode registar tempo para uma pessoa, um projeto ou uma etiqueta. Deixe uma das datas em branco para manter o período aberto desse lado. Quando as datas de atribuição das etiquetas alteram a origem da definição, o painel apresenta as origens por ordem cronológica. Passe o cursor sobre uma origem para ver desde quando se aplica.
 ---
 
 [Saiba mais na documentação →](https://beebole.com/help/documentation/projects?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

@@ -4,9 +4,9 @@ Définissez à combien de congés chaque personne a droit et suivez d'un coup d'
 
 **Pourquoi l'utiliser**
 
-- **Droits clairs** — définissez des contingents annuels par type d'absence (congés, maladie, et plus encore).
-- **Prêt pour vos règles** — reportez les jours non pris et plafonnez les soldes selon votre politique.
-- **Aucun dépassement** — le contrôle du solde restant en temps réel bloque les demandes qui excèdent le contingent.
+- **Fixez un contingent** par type d’absence et par période.
+- **Reportez les jours inutilisés** et choisissez combien peuvent être reportés.
+- **Cochez « Permettre un solde négatif »** pour autoriser la saisie d’absences au-delà du contingent.
 
 ---
 

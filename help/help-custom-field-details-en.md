@@ -1,4 +1,4 @@
-Custom field details define the type and validation rules for this field. Depending on the field type (text, number, date, date & time, URL, boolean, or unique ID), you can set constraints such as min/max values, allowed values, validation patterns, placeholder text, and formatting options. A unique ID field also makes sure no two items share the same value. These rules are enforced when users fill in the field.
+Choose a field type and set the rules for the values people can enter, such as a range for numbers or a list of allowed text values. With Unique ID, each non-empty value must be unique. For URL, you can set placeholder text. The field accepts web and app links such as `slack://`, and rejects addresses starting with `javascript:`, `data:` or `vbscript:`.
 ---
 
 [Read more in the documentation →](https://beebole.com/help/documentation/custom-fields?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

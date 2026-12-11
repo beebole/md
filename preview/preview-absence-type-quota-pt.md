@@ -4,9 +4,9 @@ Defina a quantas ausências cada pessoa tem direito e acompanhe num relance o qu
 
 **Porquê usar**
 
-- **Direitos claros** — defina os limites anuais por tipo de ausência (férias, doença e mais).
-- **Pronto para a sua política** — transite os dias não utilizados e limite os saldos às suas regras.
-- **Sem excessos** — a verificação do saldo em tempo real impede pedidos que ultrapassem o limite.
+- **Defina um limite** por tipo de ausência e período.
+- **Transfira os dias não utilizados** e defina quantos podem transitar.
+- **Ative «Permitir saldo negativo»** se for permitido registar mais ausências do que as abrangidas pelo limite.
 
 ---
 

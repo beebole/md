@@ -1,4 +1,4 @@
-Les détails du champ personnalisé définissent le type de champ et ses règles de validation. Selon le type de champ (texte, nombre, date, date et heure, URL, booléen ou identifiant unique), vous pouvez définir des contraintes telles que des valeurs minimales/maximales, des valeurs autorisées, des modèles de validation, un texte indicatif et des options de mise en forme. Un champ Identifiant unique garantit en outre que deux éléments ne partagent jamais la même valeur. Ces règles sont appliquées lorsque les utilisateurs renseignent le champ.
+Choisissez un type de champ et ses règles de saisie, par exemple une plage de nombres ou une liste de valeurs autorisées. Avec « Identifiant unique », chaque valeur renseignée doit être unique. Pour « URL », vous pouvez définir un texte indicatif. Le champ accepte les liens web et les liens vers une application comme `slack://`, et refuse les adresses commençant par `javascript:`, `data:` ou `vbscript:`.
 ---
 
 [En savoir plus dans la documentation →](https://beebole.com/help/fr/documentation/custom-fields?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

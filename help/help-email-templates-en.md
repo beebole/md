@@ -1,4 +1,4 @@
-Email templates let you customise the content of automated emails sent by the platform: sign-up and sign-in codes, invitations, mentions, submitted, approved, and rejected timesheets, reminders, approval reminders, digests, and timers stopped automatically. A template left at its default is shown in your current language and sent in each recipient's language. Templates are inherited from the organisation level and can be overridden per tag. Each template type can be edited independently.
+Edit the organisation’s email templates or override a template for a tag. Beebole shows the default text in your interface language and sends custom text as written. For trial or free accounts that Beebole has not marked as trusted, invitations outside the sender’s company domain use Beebole’s standard text and logo and show the sender’s email address.
 ---
 
 [Read more in the documentation →](https://beebole.com/help/documentation/notifications?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

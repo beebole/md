@@ -4,9 +4,9 @@ Define a cuántas ausencias tiene derecho cada persona y consulta de un vistazo 
 
 **Por qué usarlo**
 
-- **Derechos claros** — define las asignaciones anuales por tipo de ausencia (vacaciones, baja y más).
-- **Listo para tu política** — traspasa los días no utilizados y limita los saldos según tus reglas.
-- **Sin excesos** — la comprobación del saldo restante en tiempo real bloquea las solicitudes que superen la asignación.
+- **Define una asignación** por tipo de ausencia y periodo.
+- **Traspasa los días no utilizados** y limita cuántos se pueden acumular.
+- **Activa «Permitir saldo negativo»** si se pueden registrar más ausencias de las que cubre la asignación.
 
 ---
 

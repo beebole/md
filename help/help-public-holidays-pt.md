@@ -1,4 +1,4 @@
-Os Feriados definem os dias não úteis observados por este elemento. Escolha um ano e um país, opcionalmente uma região, carregue os feriados oficiais e, depois, remova os que não se aplicam ou adicione os seus. Estes dias são excluídos dos cálculos de disponibilidade e podem afetar os limites de ausência e o agendamento. Os feriados são herdados ao nível da organização e podem ser personalizados por etiqueta ou por pessoa para refletir diferenças regionais.
+Escolha o ano, o país e, se necessário, a região, selecione «Carregar feriados» e acrescente ou remova datas de acordo com o calendário local. Os feriados contam como zero horas previstas e podem ser definidos para a organização, uma etiqueta ou uma pessoa. Quando as datas de atribuição das etiquetas alteram a origem da definição, o painel apresenta as origens por ordem cronológica. Passe o cursor sobre uma origem para ver desde quando se aplica.
 ---
 
 [Saiba mais na documentação →](https://beebole.com/help/documentation/public-holidays?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

@@ -1,4 +1,4 @@
-La période valable pour la saisie de temps délimite quand le temps peut être enregistré, avec une date « Du » et/ou « Au ». Les saisies hors de cette période sont refusées, et laisser une date vide garde ce côté ouvert. Utilisez-la pour fermer un projet terminé sans l'archiver, ou pour refléter les dates de contrat d'une personne. Elle peut être définie par personne, projet ou tag, et la valeur la plus spécifique l'emporte.
+Utilisez « Du » et « Au » pour limiter la période de saisie d’une personne, d’un projet ou d’un tag. Laissez une date vide pour garder la période ouverte de ce côté. Quand les dates d’attribution des tags changent la source du réglage, le panneau affiche les sources par ordre chronologique. Survolez une source pour voir depuis quand elle s’applique.
 ---
 
 [En savoir plus dans la documentation →](https://beebole.com/help/fr/documentation/projects?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

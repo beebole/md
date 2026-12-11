@@ -1,4 +1,4 @@
-Feestdagen bepalen de niet-werkdagen die door deze entiteit worden gevolgd. Kies een jaar en een land, eventueel een regio, laad de officiële feestdagen en verwijder daarna de dagen die niet van toepassing zijn of voeg eigen dagen toe. Deze dagen worden uitgesloten van beschikbaarheidsberekeningen en kunnen van invloed zijn op verlofquota en planning. Feestdagen worden overgeërfd van het organisatieniveau en kunnen per tag of persoon worden aangepast om regionale verschillen weer te geven.
+Kies een jaar, land en eventueel regio, klik op ‘Feestdagen laden’ en voeg datums toe of verwijder ze volgens de lokale kalender. Feestdagen tellen als nul ingeroosterde uren en kunnen per organisatie, tag of persoon worden ingesteld. Als de ingangsdatums van tags bepalen uit welke bron de instelling komt, toont het paneel de bronnen in tijdsvolgorde. Ga met de muis over een bron om te zien vanaf wanneer die geldt.
 ---
 
 [Lees meer in de documentatie →](https://beebole.com/help/documentation/public-holidays?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

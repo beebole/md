@@ -4,9 +4,9 @@ Nastavte, na kolik volna má každý nárok, a sledujte zbývající limity na p
 
 **Proč to používat**
 
-- **Jasné nároky** — definujte roční příděly pro každou nepřítomnost (dovolená, nemoc a další).
-- **Připraveno na pravidla** — převádějte nevyčerpané dny a omezujte zůstatky podle svých pravidel.
-- **Žádné přečerpání** — průběžná kontrola zbývajícího zůstatku zastaví žádosti nad rámec limitu.
+- **Nastavte nárok** pro každý typ nepřítomnosti a období.
+- **Převeďte nevyčerpané volno** a nastavte limit převodu.
+- **Povolte „Povolit záporný zůstatek“**, pokud lidé mohou vyčerpat více volna, než kolik mají k dispozici.
 
 ---
 

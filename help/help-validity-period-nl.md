@@ -1,4 +1,4 @@
-De geldige periode voor tijdregistratie begrenst wanneer tijd kan worden geregistreerd, met een 'Van'- en/of 'Tot'-datum. Registraties buiten deze periode worden geweigerd; een leeg gelaten datum houdt die kant open. Gebruik het om een afgerond project te sluiten zonder het te archiveren, of om de contractdata van een persoon te volgen. In te stellen per persoon, project of tag — de meest specifieke waarde geldt.
+Met ‘Van’ en ‘Tot’ begrens je de periode waarin tijd kan worden geboekt voor een persoon, project of tag. Laat een datum leeg om de periode aan die kant open te houden. Als de ingangsdatums van tags bepalen uit welke bron de instelling komt, toont het paneel de bronnen in tijdsvolgorde. Ga met de muis over een bron om te zien vanaf wanneer die geldt.
 ---
 
 [Lees meer in de documentatie →](https://beebole.com/help/documentation/projects?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

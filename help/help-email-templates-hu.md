@@ -1,4 +1,4 @@
-Az e-mail sablonokkal testreszabhatja a platform által küldött automatikus e-mailek tartalmát: a regisztrációs és bejelentkezési kódokat, a meghívásokat, az említéseket, az elküldött, jóváhagyott és elutasított munkaidő-nyilvántartásokat, az emlékeztetőket, a jóváhagyási emlékeztetőket, az összefoglalókat és az automatikusan leállított időzítőket. Az alapértelmezett állapotban hagyott sablon az Ön aktuális nyelvén jelenik meg, és minden címzett a saját nyelvén kapja meg. A sablonok a szervezeti szintről öröklődnek, és címkénként felülírhatók. Minden sablontípus külön szerkeszthető.
+Szerkessze a szervezet e-mail-sablonjait, vagy állítson be saját sablont egy címkéhez. A Beebole az alapértelmezett szöveget a felület nyelvén jeleníti meg, a saját szöveget pedig változtatás nélkül küldi el. Ha a Beebole egy próbaidős vagy ingyenes fiókot nem jelölt megbízhatónak, a feladó céges domainjén kívülre küldött meghívókban a Beebole szokásos szövege és logója, valamint a feladó e-mail-címe szerepel.
 ---
 
 [Tudjon meg többet a dokumentációban →](https://beebole.com/help/documentation/notifications?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

@@ -1,4 +1,4 @@
-Die Details des benutzerdefinierten Felds legen den Feldtyp und die Validierungsregeln für dieses Feld fest. Je nach Feldtyp (Text, Zahl, Datum, Datum und Uhrzeit, URL, Boolesch oder eindeutige ID) können Sie Einschränkungen wie Minimal-/Maximalwerte, zulässige Werte, Validierungsmuster, Platzhaltertext und Formatierungsoptionen festlegen. Ein Feld vom Typ Eindeutige ID stellt zudem sicher, dass keine zwei Elemente denselben Wert haben. Diese Regeln werden durchgesetzt, wenn Benutzer das Feld ausfüllen.
+Wählen Sie den Feldtyp und die Eingaberegeln, etwa einen Zahlenbereich oder eine Liste zulässiger Textwerte. Bei „Eindeutige ID“ muss jeder eingetragene Wert eindeutig sein. Für „URL“ können Sie einen Platzhalter festlegen. Das Feld akzeptiert Web- und App-Links wie `slack://` und lehnt Adressen ab, die mit `javascript:`, `data:` oder `vbscript:` beginnen.
 ---
 
 [Mehr in der Dokumentation →](https://beebole.com/help/documentation/custom-fields?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

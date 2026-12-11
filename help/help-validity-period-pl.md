@@ -1,4 +1,4 @@
-Okres ważności dla rejestracji czasu wyznacza, kiedy można rejestrować czas, za pomocą daty „Od” i/lub „Do”. Wpisy spoza tego okresu są odrzucane, a pozostawienie pustej daty pozostawia tę stronę otwartą. Użyj go, aby zamknąć ukończony projekt bez archiwizacji lub odwzorować daty umowy danej osoby. Można go ustawić dla osoby, projektu lub tagu — obowiązuje najbardziej szczegółowa wartość.
+Użyj pól „Od” i „Do”, aby ograniczyć okres rejestracji czasu dla osoby, projektu lub tagu. Pozostaw datę pustą, jeśli dany koniec okresu ma pozostać otwarty. Gdy daty przypisania tagów zmieniają źródło ustawienia, panel wyświetla źródła w kolejności chronologicznej. Najedź na źródło, aby sprawdzić, od kiedy obowiązuje.
 ---
 
 [Dowiedz się więcej w dokumentacji →](https://beebole.com/help/documentation/projects?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

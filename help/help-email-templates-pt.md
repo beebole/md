@@ -1,4 +1,4 @@
-Os Modelos de e-mail permitem personalizar o conteúdo dos e-mails automáticos enviados pela plataforma: códigos de registo e de início de sessão, convites, menções, folhas de horas enviadas, aprovadas e rejeitadas, lembretes, lembretes de aprovação, resumos e temporizadores parados automaticamente. Enquanto um modelo se mantiver predefinido, é apresentado no seu idioma atual e enviado no idioma de cada destinatário. Os modelos são herdados ao nível da organização e podem ser substituídos por etiqueta. Cada tipo de modelo pode ser editado de forma independente.
+Edite os modelos de e-mail da organização ou personalize um modelo para uma etiqueta. O Beebole mostra o texto predefinido no idioma da interface e envia o texto personalizado tal como foi escrito. Nas contas gratuitas ou de avaliação que o Beebole não tenha marcado como fidedignas, os convites para fora do domínio empresarial do remetente mostram o texto padrão e o logótipo do Beebole, bem como o endereço de e-mail do remetente.
 ---
 
 [Saiba mais na documentação →](https://beebole.com/help/documentation/notifications?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

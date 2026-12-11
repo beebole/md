@@ -1,4 +1,4 @@
-Il periodo valido per la registrazione del tempo delimita quando è possibile registrare il tempo, con una data «Dal» e/o «Al». Le registrazioni al di fuori del periodo vengono rifiutate e una data lasciata vuota mantiene quel lato aperto. Usalo per chiudere un progetto concluso senza archiviarlo, o per rispecchiare le date di contratto di una persona. Può essere impostato per persona, progetto o tag, e prevale il valore più specifico.
+Usa «Dal» e «Al» per limitare il periodo in cui si può registrare il tempo per una persona, un progetto o un tag. Lascia vuota una data per mantenere aperto il periodo da quel lato. Se le date di assegnazione dei tag cambiano l’origine dell’impostazione, il pannello elenca le fonti in ordine cronologico. Passa il puntatore su una fonte per vedere da quando si applica.
 ---
 
 [Maggiori informazioni nella documentazione →](https://beebole.com/help/documentation/projects?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

@@ -4,9 +4,9 @@ Określ, ile urlopu przysługuje każdej osobie, i jednym spojrzeniem sprawdź, 
 
 **Dlaczego warto**
 
-- **Jasne uprawnienia** — definiuj roczne limity dla każdej nieobecności (urlop, chorobowe i inne).
-- **Gotowe na każdą politykę** — przenoś niewykorzystane dni i ograniczaj salda zgodnie z Twoimi zasadami.
-- **Bez przekraczania limitów** — bieżąca kontrola salda blokuje wnioski wykraczające poza limit.
+- **Ustal limit** dla każdego typu nieobecności i okresu.
+- **Przenoś niewykorzystane dni** i określ, ile może przejść na kolejny okres.
+- **Włącz „Pozwól na ujemne saldo”**, jeśli można rejestrować nieobecności ponad przyznany limit.
 
 ---
 

@@ -1,4 +1,4 @@
-Os Detalhes do campo personalizado definem o tipo de campo e as regras de validação para este campo. Consoante o tipo de campo (texto, número, data, data e hora, URL, booleano ou ID único), pode definir restrições como valores mínimos/máximos, valores permitidos, padrões de validação, texto indicativo e opções de formatação. Um campo ID único garante ainda que dois elementos nunca partilham o mesmo valor. Estas regras são aplicadas quando os utilizadores preenchem o campo.
+Escolha o tipo de campo e as regras de introdução de dados, como um intervalo numérico ou uma lista de valores de texto permitidos. Com «ID único», cada valor preenchido tem de ser único. Em «URL», pode definir um texto de exemplo. O campo aceita ligações à Web e a aplicações, como `slack://`, e rejeita endereços que comecem por `javascript:`, `data:` ou `vbscript:`.
 ---
 
 [Saiba mais na documentação →](https://beebole.com/help/documentation/custom-fields?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

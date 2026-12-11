@@ -4,9 +4,9 @@ Set how much leave each person is entitled to and track what's left at a glance.
 
 **Why use it**
 
-- **Clear entitlements** — define yearly allowances per absence type (holiday, sick, and more).
-- **Policy-ready** — carry over unused days and cap balances to your rules.
-- **No over-booking** — live remaining-balance checks stop requests that exceed the quota.
+- **Set an allowance** for each time off type and period.
+- **Carry unused leave forward** and set a limit on how much carries over.
+- **Select Allow negative balance** if people may record more time off than their allowance covers.
 
 ---
 
