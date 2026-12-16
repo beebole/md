@@ -1,4 +1,4 @@
-Ez a szakasz tartalmazza azt az e-mail-címet, amellyel a személy bejelentkezik, és a hozzá rendelt szerepkört. A szerepkör határozza meg, mit láthat és tehet ez a személy az alkalmazás egészében. Amíg a személy nem csatlakozott, a profilja tetején megjelenik a „Meghívás e-mailben” gomb, a meghívó elküldése után pedig a „Függőben lévő meghívás” állapot.
+A személy az itt megadott e-mail-címmel jelentkezik be, a szerepköre pedig meghatározza, mit láthat és tehet. Ha jogosult kezelni ezt a személyt, és az illető még nem csatlakozott, a profilja tetején a „Meghívás e-mailben” gombbal küldhet meghívót vagy újat a lejárt helyett. Amíg a hivatkozás érvényes, a „Függőben lévő meghívás…” gombbal újraküldheti a meghívót. Már felhasznált vagy érvénytelen hivatkozás esetén a bejelentkezési oldal azt javasolja, hogy a meghívott azzal az e-mail-címmel jelentkezzen be, amelyre a meghívót kapta.
 ---
 
 [Tudjon meg többet a dokumentációban →](https://beebole.com/help/documentation/people?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

@@ -1,4 +1,4 @@
-Tato sekce obsahuje e-mailovou adresu, kterou se osoba přihlašuje, a roli, která jí je přiřazena. Role určuje, co tato osoba může v celé aplikaci vidět a dělat. Dokud se osoba nepřipojí, zobrazuje se v horní části jejího profilu tlačítko „Pozvat e-mailem“ a po odeslání pozvánky stav „Čekající pozvánka“.
+Tato osoba se přihlašuje uvedenou e-mailovou adresou a její role určuje, co může vidět a dělat. Pokud můžete tuto osobu spravovat a ještě se nepřipojila, tlačítkem „Pozvat e-mailem“ nahoře v jejím profilu odešlete pozvánku nebo nahradíte tu, jejíž platnost vypršela. Dokud odkaz platí, tlačítko „Čekající pozvánka…“ umožňuje pozvánku odeslat znovu. U použitého nebo neplatného odkazu přihlašovací stránka doporučí použít e-mailovou adresu, na kterou pozvánka přišla.
 ---
 
 [Více informací v dokumentaci →](https://beebole.com/help/documentation/people?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)

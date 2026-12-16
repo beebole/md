@@ -1,4 +1,4 @@
-Esta sección contiene la dirección de correo electrónico con la que esta persona inicia sesión y el rol que tiene asignado. El rol determina qué puede ver y hacer esta persona en toda la aplicación. Mientras la persona no se haya unido, aparece en la parte superior de su perfil el botón «Invitar por email», con el estado «Invitación pendiente» una vez enviada una invitación.
+Esta persona inicia sesión con la dirección de correo que figura aquí y su rol determina qué puede ver y hacer. Si puede gestionar a esta persona y aún no se ha unido, use «Invitar por email» en la parte superior de su perfil para enviar una invitación o sustituir una caducada. Mientras el enlace sea válido, el botón «Invitación pendiente…» permite reenviarla. Si el enlace ya se ha usado o no es válido, la página de inicio de sesión recomienda usar la dirección a la que se envió la invitación.
 ---
 
 [Más información en la documentación →](https://beebole.com/help/es/documentation/people?utm_source=app.beebole.com&utm_medium=referral&utm_content=tooltip)
